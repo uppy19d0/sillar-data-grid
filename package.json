@@ -31,11 +31,11 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react-swc": "^4.3.3",
     "axe-core": "^4.13.0",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.0.1",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "typescript": "^5.9.3",
-    "vite": "^6.4.3"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
   },
   "publishConfig": { "access": "public", "provenance": true },
   "engines": { "node": ">=20" }
